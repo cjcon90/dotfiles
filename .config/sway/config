@@ -42,7 +42,9 @@ focus_follows_mouse yes
 ### Output
 # Per-desk layouts live in apply-display-profile.sh, matched on monitor serial.
 exec_always /usr/bin/bash ~/.config/sway/apply-display-profile.sh
-output * bg ~/.config/sway/dracula-kraken.png fill
+output * bg ~/.config/sway/dracula.png fill
+# Per-machine overrides (KVM-shared desk), picked by username.
+include ~/.config/sway/hosts/$USER.conf
 
 ### Appearance
 gaps inner 14
