@@ -8,7 +8,7 @@
     "clock"
   ],
   "modules-right": [
-    "idle_inhibitor",
+    "custom/user",
     "custom/brightness",
     "pulseaudio",
     "temperature",
@@ -62,15 +62,6 @@
       "on-click-middle": "shift_reset"
     }
   },
-  "idle_inhibitor": {
-    "format": "{icon} ",
-    "format-icons": {
-      "activated": "󰅶",
-      "deactivated": "󰾪"
-    },
-    "tooltip-format-activated": "Idle inhibitor: on",
-    "tooltip-format-deactivated": "Idle inhibitor: off"
-  },
   "custom/brightness": {
     "exec": "~/.config/waybar/scripts/brightness.sh get",
     "return-type": "json",
@@ -121,6 +112,11 @@
     "scroll-step": 1,
     "on-scroll-up": "swayosd-client --output-volume +1 --max-volume 100",
     "on-scroll-down": "swayosd-client --output-volume -1"
+  },
+  "custom/user": {
+    "exec": "case $USER in cjcon90) echo 󰋜;; ciaranconcannon) echo 󰃖;; esac",
+    "format": "{} ",
+    "interval": "once"
   },
   "custom/vpn": {
     "exec": "nmcli con show --active 2>/dev/null | grep -oP 'proton[^ ]*' | head -1 | xargs -I{} echo ' {} ' || echo ''",

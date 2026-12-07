@@ -33,8 +33,8 @@ window#waybar {
 #temperature,
 #tray,
 #bluetooth,
-#idle_inhibitor,
 #custom-notification,
+#custom-user,
 #custom-vpn {
   color: @Comment;
   border-color: @Comment;
@@ -77,14 +77,6 @@ window#waybar {
   color: @Orange;
 }
 
-#idle_inhibitor {
-  color: @Comment;
-}
-
-#idle_inhibitor.activated {
-  color: @Green;
-}
-
 @keyframes blink {
     to {
         background-color: @Red;
@@ -123,6 +115,10 @@ window#waybar {
 
 #custom-vpn {
   color: @Yellow;
+}
+
+#custom-user {
+  font-size: 20px;
 }
 
 #temperature {
