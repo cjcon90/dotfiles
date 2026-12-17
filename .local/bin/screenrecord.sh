@@ -15,5 +15,5 @@ else
 fi
 
 mkdir -p "$folder"
-notify-send -t 1500 "Screen recording started" "Press M2 again to stop"
+notify-send -t 1500 "Screen recording started" "Run again to stop"
 wf-recorder "${target[@]}" -f "$folder/$(date +%Y%m%d-%H%M%S).mp4"

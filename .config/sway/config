@@ -111,6 +111,8 @@ layer_effects "swayosd" "blur enable; blur_ignore_transparent enable"
 ### Screenshot
 bindsym Print exec ~/.local/bin/screenshot.sh
 bindsym Shift+Print exec ~/.local/bin/screenshot_select.sh
+bindsym Ctrl+Print exec ~/.local/bin/screenrecord.sh
+bindsym Ctrl+Shift+Print exec ~/.local/bin/screenrecord.sh select
 
 ### Key bindings
 
