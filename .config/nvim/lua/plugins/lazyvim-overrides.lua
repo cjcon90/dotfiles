@@ -136,6 +136,9 @@ return {
   { "rcarriga/nvim-dap-ui", enabled = false },
   { "theHamsta/nvim-dap-virtual-text", enabled = false },
 
+  -- ── Markdown preview (browser-based, not used) ─────────────────
+  { "iamcco/markdown-preview.nvim", enabled = false },
+
   -- ── Noice ───────────────────────────────────────────────────────
   {
     "folke/noice.nvim",
