@@ -26,7 +26,7 @@ alias ....='cd ../../..'
 
 # ── Aliases: modern replacements ──────────────────────────────────────────────
 if command -v eza &>/dev/null; then
-    alias ls='eza --color=auto --group-directories-first --icons'
+    alias ls='eza --color=auto --group-directories-first --icons=auto'
     alias ll='eza -lah --git --group-directories-first --icons'
     alias lt='eza --tree --level=2 --icons'
     alias lta='eza --tree --level=3 -a --icons'
